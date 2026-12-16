@@ -1,5 +1,7 @@
 # dsh-provider-model-list
 
+English | [简体中文](README.zh.md)
+
 Configure a model-list URL, request and field-extraction script for each model
 provider in DeepSeek Harness (DSH). The Models page's **Get available models**
 action then uses that provider's script.
