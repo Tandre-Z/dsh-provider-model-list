@@ -1,0 +1,7 @@
+- insert:
+    - id: custom-model-discovery
+      name: 'dsh-provider-model-list'
+      config:
+        enabled: true
+        timeoutMs: 20000
+        scripts: {}

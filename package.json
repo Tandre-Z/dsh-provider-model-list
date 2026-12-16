@@ -1,0 +1,54 @@
+{
+  "name": "dsh-provider-model-list",
+  "version": "0.1.0",
+  "description": "Configure a model-list URL, request and field-extraction script for each model provider in DeepSeek Harness.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Tandre-Z",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tandre-Z/dsh-provider-model-list.git"
+  },
+  "homepage": "https://github.com/Tandre-Z/dsh-provider-model-list#readme",
+  "bugs": {
+    "url": "https://github.com/Tandre-Z/dsh-provider-model-list/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "model-list",
+    "provider-models"
+  ],
+  "scripts": {
+    "test": "node --test test/core.test.mjs test/host.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

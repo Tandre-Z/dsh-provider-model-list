@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Provider model list",
+    "description": "Configure a request and field-extraction script for each model provider in DeepSeek Harness. Providers appear as rows in Settings → Provider model list; the Models page's Get available models action then uses each provider's script."
+  }
+}
