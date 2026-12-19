@@ -20,11 +20,19 @@ JSON object or a top-level array with its own field names.
 
 In the DSH Web GUI: **Plugins → Add plugin**, then choose this directory.
 
+From npm (recommended):
+
+```sh
+dsh plugin --profile web add dsh-provider-model-list
+```
+
 From the public repository:
 
 ```sh
 dsh plugin --profile web add github:Tandre-Z/dsh-provider-model-list
 ```
+
+For the desktop app, use `--profile desktop` instead.
 
 The Host half registers the model-list wrapper and three routes under
 `/api/provider-model-list/`. The Client half adds a settings section.

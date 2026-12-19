@@ -1,6 +1,6 @@
 {
   "name": "dsh-provider-model-list",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Configure a model-list URL, request and field-extraction script for each model provider in DeepSeek Harness.",
   "type": "module",
   "license": "MIT",

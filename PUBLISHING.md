@@ -59,12 +59,13 @@ description:
 The description has `: ` and is therefore quoted. The rules also ask for the
 `dsh-plugin` topic and real working code; both are satisfied here.
 
-## 4. Optional: npm and other indexes
+## 4. npm and other indexes
 
-The unscoped package name `dsh-provider-model-list` was unclaimed on npm when
-this checklist was written; verify again before publishing. npm publishing is
-optional for listing. If published, keep `repository` pointing at the public
-GitHub repository.
+The package is published on npm as `dsh-provider-model-list`; see `package.json`
+for the current version. The awesome-dsh-plugin catalog resolves the npm package
+automatically from its `repository` field — no catalog entry field or separate PR
+is needed for a release. Keep `repository` pointing at the public GitHub
+repository.
 
 Other community indexes largely auto-discover public repositories carrying the
 `dsh-plugin` topic (for example `dshhub.dev` and `dshplugin.online`). Each may

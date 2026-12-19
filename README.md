@@ -15,11 +15,19 @@
 
 在 DSH Web 界面中：**插件 → 添加插件**，然后选择本目录。
 
-从公开仓库安装：
+从 npm 安装（推荐）：
+
+```sh
+dsh plugin --profile web add dsh-provider-model-list
+```
+
+从 GitHub 安装：
 
 ```sh
 dsh plugin --profile web add github:Tandre-Z/dsh-provider-model-list
 ```
+
+桌面版请把 `--profile web` 换成 `--profile desktop`。
 
 Host 半注册模型列表包装器以及 `/api/provider-model-list/` 下的三个路由；Client 半添加一个设置页面。
 
